@@ -11,12 +11,15 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as CareerRouteImport } from './routes/career'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as InfrastructureRouteImport } from './routes/infrastructure'
 import { Route as ProductsRouteImport } from './routes/products'
 import { Route as QualityRouteImport } from './routes/quality'
+import { Route as FeedbackComplaintRouteImport } from './routes/feedback.complaint'
+import { Route as FeedbackGeneralRouteImport } from './routes/feedback.general'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -26,6 +29,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CareerRoute = CareerRouteImport.update({
+  id: '/career',
+  path: '/career',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -58,80 +66,111 @@ const QualityRoute = QualityRouteImport.update({
   path: '/quality',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FeedbackComplaintRoute = FeedbackComplaintRouteImport.update({
+  id: '/feedback/complaint',
+  path: '/feedback/complaint',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FeedbackGeneralRoute = FeedbackGeneralRouteImport.update({
+  id: '/feedback/general',
+  path: '/feedback/general',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/career': typeof CareerRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/industries': typeof IndustriesRoute
   '/infrastructure': typeof InfrastructureRoute
   '/products': typeof ProductsRoute
   '/quality': typeof QualityRoute
+  '/feedback/complaint': typeof FeedbackComplaintRoute
+  '/feedback/general': typeof FeedbackGeneralRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/career': typeof CareerRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/industries': typeof IndustriesRoute
   '/infrastructure': typeof InfrastructureRoute
   '/products': typeof ProductsRoute
   '/quality': typeof QualityRoute
+  '/feedback/complaint': typeof FeedbackComplaintRoute
+  '/feedback/general': typeof FeedbackGeneralRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/career': typeof CareerRoute
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/industries': typeof IndustriesRoute
   '/infrastructure': typeof InfrastructureRoute
   '/products': typeof ProductsRoute
   '/quality': typeof QualityRoute
+  '/feedback/complaint': typeof FeedbackComplaintRoute
+  '/feedback/general': typeof FeedbackGeneralRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/about'
+    | '/career'
     | '/contact'
     | '/gallery'
     | '/industries'
     | '/infrastructure'
     | '/products'
     | '/quality'
+    | '/feedback/complaint'
+    | '/feedback/general'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/career'
     | '/contact'
     | '/gallery'
     | '/industries'
     | '/infrastructure'
     | '/products'
     | '/quality'
+    | '/feedback/complaint'
+    | '/feedback/general'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/career'
     | '/contact'
     | '/gallery'
     | '/industries'
     | '/infrastructure'
     | '/products'
     | '/quality'
+    | '/feedback/complaint'
+    | '/feedback/general'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  CareerRoute: typeof CareerRoute
   ContactRoute: typeof ContactRoute
   GalleryRoute: typeof GalleryRoute
   IndustriesRoute: typeof IndustriesRoute
   InfrastructureRoute: typeof InfrastructureRoute
   ProductsRoute: typeof ProductsRoute
   QualityRoute: typeof QualityRoute
+  FeedbackComplaintRoute: typeof FeedbackComplaintRoute
+  FeedbackGeneralRoute: typeof FeedbackGeneralRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -148,6 +187,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/career': {
+      id: '/career'
+      path: '/career'
+      fullPath: '/career'
+      preLoaderRoute: typeof CareerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -192,18 +238,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof QualityRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/feedback/complaint': {
+      id: '/feedback/complaint'
+      path: '/feedback/complaint'
+      fullPath: '/feedback/complaint'
+      preLoaderRoute: typeof FeedbackComplaintRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/feedback/general': {
+      id: '/feedback/general'
+      path: '/feedback/general'
+      fullPath: '/feedback/general'
+      preLoaderRoute: typeof FeedbackGeneralRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  CareerRoute: CareerRoute,
   ContactRoute: ContactRoute,
   GalleryRoute: GalleryRoute,
   IndustriesRoute: IndustriesRoute,
   InfrastructureRoute: InfrastructureRoute,
   ProductsRoute: ProductsRoute,
   QualityRoute: QualityRoute,
+  FeedbackComplaintRoute: FeedbackComplaintRoute,
+  FeedbackGeneralRoute: FeedbackGeneralRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
