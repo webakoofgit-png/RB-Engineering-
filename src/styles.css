@@ -100,6 +100,7 @@ body,button,input,select,textarea,h1,h2,h3,.logo-mark,.logo-type,.feature p,.pro
 .reference-header .brand-logo-image{max-width:none;flex-shrink:0}
 .reference-header .desktop-nav{font-size:13px;gap:26px}
 .reference-header .desktop-nav a{font-size:13px;letter-spacing:.1px}
+.reference-header .feedback-nav>span{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1px;color:var(--navy)}
 .reference-header .header-cta{font-size:11px}
 .reference-home .hero{margin-top:74px}.reference-hero{height:430px;min-height:430px;padding:70px 5.5vw 50px;background:#092957}.reference-hero .hero-bg{background:linear-gradient(90deg,#061a35ee 0%,#061a35a8 55%,#061a3540),url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2000&q=90') center/cover}.reference-hero .hero-content{max-width:670px}.reference-hero .hero-content h1{font-size:clamp(42px,5vw,78px);line-height:.98;margin:18px 0 18px}.reference-hero .hero-copy{font-size:14px;max-width:390px}.reference-hero .hero-actions{margin-top:22px}.reference-hero .button-orange{background:#f9a51a}.reference-hero .hero-bottom{bottom:18px}
 .benefit-strip{display:grid;grid-template-columns:repeat(4,1fr);margin:0 auto;padding:15px 5vw;background:#092957;color:#fff;border-top:1px solid #7892ad55;gap:16px}.benefit-strip span{padding-left:16px;border-left:1px solid #ffffff55;text-transform:uppercase;font:700 10px/1.4 Inter;letter-spacing:.4px}.benefit-strip span:first-child{border-left:0}.benefit-strip small{color:#c2d0de;font:500 9px Inter;text-transform:none}
@@ -117,7 +118,7 @@ body,button,input,select,textarea,h1,h2,h3,.logo-mark,.logo-type,.feature p,.pro
 .reference-hero .hero-content{max-width:100%;width:100%}
 .reference-hero .hero-content h1{font-size:clamp(30px,3.6vw,58px);line-height:1;text-align:left;white-space:nowrap}
 @media(max-width:850px){.reference-hero .hero-content h1{white-space:normal;font-size:clamp(34px,9vw,58px)}}
-.feedback-nav{position:relative;display:flex;align-items:center}.feedback-nav>span{display:flex;align-items:center;gap:4px;cursor:pointer}.feedback-menu{position:absolute;top:calc(100% + 18px);left:-14px;display:grid;min-width:210px;padding:8px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 28px #0929571c;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}.feedback-nav:hover .feedback-menu,.feedback-nav:focus-within .feedback-menu{opacity:1;visibility:visible;transform:none}.feedback-menu a{padding:10px 12px!important;white-space:nowrap!important;color:var(--ink)!important}.feedback-menu a:hover{background:#f1f5f8;color:var(--orange)!important}.mobile-feedback-label{margin-top:8px;color:var(--orange);font-weight:700}
+.feedback-nav{position:relative;display:flex;align-items:center}.feedback-nav>span{display:flex;align-items:center;gap:4px;cursor:pointer}.feedback-menu{position:absolute;top:calc(100% + 14px);left:-14px;display:grid;min-width:0;padding:0;background:transparent;border:0;box-shadow:none;border-radius:0;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}.feedback-nav:hover .feedback-menu,.feedback-nav:focus-within .feedback-menu{opacity:1;visibility:visible;transform:none}.feedback-menu a{padding:8px 0!important;white-space:nowrap!important;color:var(--navy)!important;font-size:14px!important;font-weight:700!important;letter-spacing:0!important}.feedback-menu a:hover{background:transparent;color:var(--orange)!important}.feedback-menu a+a{margin-top:2px;background:transparent}.mobile-feedback-label{margin-top:8px;color:var(--orange);font-weight:700}
 .feedback-page{padding:70px 8vw;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.feedback-note h2{font-size:clamp(36px,4vw,60px);line-height:1;text-transform:uppercase;margin:14px 0 24px}.feedback-note p{max-width:420px;color:#65727a;line-height:1.7;font-size:14px}.feedback-page form{display:grid;gap:18px}.feedback-page label{display:grid;gap:7px;color:#78858b;font-size:10px;letter-spacing:1px;text-transform:uppercase}.feedback-page input,.feedback-page select,.feedback-page textarea{border:0;border-bottom:1px solid var(--line);padding:11px 0;outline:0;color:var(--ink);resize:vertical;background:transparent}.feedback-page input:focus,.feedback-page select:focus,.feedback-page textarea:focus{border-color:var(--orange)}
 @media(max-width:850px){.feedback-page{padding:55px 6vw;grid-template-columns:1fr;gap:40px}.feedback-menu{display:none}}
 .brand-logo-image{display:block;width:150px;height:58px;object-fit:contain;object-position:left center}.career-page{padding:70px 8vw;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.career-copy h2{font-size:clamp(38px,4vw,62px);line-height:1;text-transform:uppercase;margin:14px 0 24px}.career-copy>p{max-width:430px;color:#65727a;line-height:1.7;font-size:14px}.career-points{display:grid;gap:12px;margin-top:34px;border-top:1px solid var(--line);padding-top:18px}.career-points span{font:600 12px Inter;text-transform:uppercase;color:var(--navy)}.career-page form{display:grid;gap:18px}.career-page label{display:grid;gap:7px;color:#78858b;font-size:10px;letter-spacing:1px;text-transform:uppercase}.career-page input,.career-page textarea{border:0;border-bottom:1px solid var(--line);padding:11px 0;outline:0;color:var(--ink);resize:vertical;background:transparent}.career-page input:focus,.career-page textarea:focus{border-color:var(--orange)}
@@ -280,8 +281,35 @@ h1 em,h2 em,.intro-copy h2 span,.section-heading h2 span,.infra h2 span{color:va
 .rb-footer-contact p{display:grid;grid-template-columns:78px 1fr;gap:10px}
 .rb-footer-contact b{color:#fff}
 .rb-footer-socials{display:flex;gap:22px}
-.rb-footer-socials a{color:#dce2e6;font-size:22px;font-weight:700;line-height:1}
+.rb-footer-socials a{display:block;width:22px;height:22px;color:transparent;font-size:0;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.9}
+.rb-footer-socials a:nth-child(1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23dce2e6' stroke-width='2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Ccircle cx='17.5' cy='6.5' r='1' fill='%23dce2e6' stroke='none'/%3E%3C/svg%3E")}
+.rb-footer-socials a:nth-child(2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23dce2e6'%3E%3Cpath d='M14 8h3V5h-3c-2.8 0-5 2.2-5 5v2H6v3h3v6h3v-6h3l1-3h-4v-2c0-1.1.9-2 2-2Z'/%3E%3C/svg%3E")}
+.rb-footer-socials a:nth-child(3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23dce2e6'%3E%3Cpath d='M5 8H2v13h3V8Zm-1.5-6A1.8 1.8 0 1 0 3.5 5.6 1.8 1.8 0 0 0 3.5 2ZM10 8H7v13h3v-7c0-2 1-3 2.7-3 1.6 0 2.3 1 2.3 3v7h3v-8c0-3.6-1.9-5.5-4.7-5.5-1.7 0-2.8.9-3.3 1.7V8Z'/%3E%3C/svg%3E")}
+.rb-footer-socials a:nth-child(4){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23dce2e6'%3E%3Cpath d='M18.2 2H22l-8.3 9.5L23.5 22h-7.7l-6-7.8L3 22H0l8.8-10.1L.5 2h7.9l5.4 7.1L18.2 2Zm-1.4 17.8h2.1L6.8 4.1H4.5l12.3 15.7Z'/%3E%3C/svg%3E")}
 .rb-footer-socials a:hover{color:var(--orange)}
+.rb-footer-contact p:last-child{font-size:0}
+.rb-footer-contact p:last-child::after{content:"A-87/2, Phase 2, Nardana MIDC, Dhule, Maharashtra - 425406, India";font-size:14px}
+.reference-home .contact-details span:first-child,.contact-page .contact-details span:first-child{font-size:0}
+.reference-home .contact-details span:first-child::after,.contact-page .contact-details span:first-child::after{content:"A-87/2, Phase 2, Nardana MIDC, Dhule, Maharashtra - 425406, India";font-size:13px}
+.utility-bar span:first-child{font-size:0}.utility-bar span:first-child::after{content:"+91 12345 67890  |  +91 98765 43210";font-size:10px}
+.utility-bar span:nth-child(2){font-size:0}.utility-bar span:nth-child(2)::after{content:"rbengineering1412@gmail.com";font-size:10px}
+.rb-footer-contact p:nth-child(1),.rb-footer-contact p:nth-child(2){font-size:0}
+.rb-footer-contact p:nth-child(1)::after{content:"Email:  rbengineering1412@gmail.com";font-size:14px}
+.rb-footer-contact p:nth-child(2)::after{content:"Phone No:  +91 12345 67890  |  +91 98765 43210";font-size:14px}
+.rb-footer-contact p:nth-child(2),.rb-footer-contact p:nth-child(3),.rb-footer-contact p:nth-child(4){font-size:0!important;text-align:left!important;line-height:1.6}
+.rb-footer-contact p:nth-child(2)::after{content:"Email:  rbengineering1412@gmail.com";display:block;font-size:14px}
+.rb-footer-contact p:nth-child(3)::after{content:"Phone No:  +91 12345 67890  |  +91 98765 43210";display:block;font-size:14px}
+.rb-footer-contact p:nth-child(4)::after{content:"Address:  A-87/2, Phase 2, Nardana MIDC, Dhule, Maharashtra - 425406, India";display:block;font-size:14px}
+.rb-footer-contact p:nth-child(2),.rb-footer-contact p:nth-child(3),.rb-footer-contact p:nth-child(4){display:grid;grid-template-columns:85px minmax(0,1fr);column-gap:15px;align-items:start}
+.rb-footer-contact p:nth-child(2) b,.rb-footer-contact p:nth-child(3) b,.rb-footer-contact p:nth-child(4) b{grid-column:1;font-size:14px;white-space:nowrap}
+.rb-footer-contact p:nth-child(2)::after{content:"rbengineering1412@gmail.com";grid-column:2;grid-row:1}
+.rb-footer-contact p:nth-child(3)::after{content:"+91 12345 67890  |  +91 98765 43210";grid-column:2;grid-row:1}
+.rb-footer-contact p:nth-child(4)::after{content:"A-87/2, Phase 2, Nardana MIDC, Dhule, Maharashtra - 425406, India";grid-column:2;grid-row:1}
+.rb-footer-contact p:nth-child(3)::after{content:"+91 12345 67890\A+91 98765 43210";white-space:pre-line;grid-column:2;grid-row:1}
+.reference-home .contact-details span:nth-child(2),.contact-page .contact-details span:nth-child(2){font-size:0}
+.reference-home .contact-details span:nth-child(2)::after,.contact-page .contact-details span:nth-child(2)::after{content:"rbengineering1412@gmail.com";font-size:13px}
+.reference-home .contact-details span:nth-child(3),.contact-page .contact-details span:nth-child(3){font-size:0}
+.reference-home .contact-details span:nth-child(3)::after,.contact-page .contact-details span:nth-child(3)::after{content:"+91 12345 67890  |  +91 98765 43210";font-size:13px}
 .rb-footer-bottom{border-top:1px solid #ffffff2b;padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#aeb8c0;font-size:12px}
 .rb-footer-bottom a{color:#fff}
 .reference-home>footer:not(.rb-footer){display:none}
@@ -358,6 +386,10 @@ footer .brand-logo-inverse{display:block}
 .reference-home .contact input,.reference-home .contact select,.reference-home .contact textarea{color:#191c20;border-color:#aeb8c2}
 .reference-home .contact input::placeholder,.reference-home .contact textarea::placeholder{color:#71808a}
 .reference-home .contact .button{background:#002041;color:#fff}
+h1,h2,h3{color:#002041}
+h1 em,h2 em,h3 em{color:#FFB400}
+.hero h1,.page-hero h1{color:#fff}
+.intro-copy h2 span,.section-heading h2 span,.infra h2 span{color:#FFB400}
 .reference-home .infra{background:#eef1f3}
 .reference-home .infra-heading{display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;align-items:start;margin-bottom:46px;background:#fff;border:1px solid #dce2e5;border-radius:18px;padding:42px 44px;box-shadow:0 16px 40px #0020410c}
 .reference-home .infra-heading h2{font-size:clamp(36px,4.4vw,62px);margin-top:12px}
@@ -371,6 +403,7 @@ footer .brand-logo-inverse{display:block}
 .reference-home .infra-strip{gap:18px}
 .reference-home .infra-strip img{border-radius:14px;filter:saturate(.78);box-shadow:0 12px 28px #00204112}
 .reference-home .infra-strip img:first-child{border-radius:18px}
+.reference-header~.inner-page{padding-top:102px}
 @media(max-width:850px){.reference-home .infra-heading{display:block}.reference-home .infra-copy{margin-top:30px}.reference-home .infra-heading h2{font-size:38px}}
 @media(min-width:851px){
   .reference-home .infra{padding-top:70px;padding-bottom:28px}
