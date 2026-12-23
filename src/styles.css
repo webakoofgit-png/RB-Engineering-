@@ -358,6 +358,37 @@ footer .brand-logo-inverse{display:block}
 .reference-home .contact input,.reference-home .contact select,.reference-home .contact textarea{color:#191c20;border-color:#aeb8c2}
 .reference-home .contact input::placeholder,.reference-home .contact textarea::placeholder{color:#71808a}
 .reference-home .contact .button{background:#002041;color:#fff}
+.reference-home .infra{background:#eef1f3}
+.reference-home .infra-heading{display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;align-items:start;margin-bottom:46px;background:#fff;border:1px solid #dce2e5;border-radius:18px;padding:42px 44px;box-shadow:0 16px 40px #0020410c}
+.reference-home .infra-heading h2{font-size:clamp(36px,4.4vw,62px);margin-top:12px}
+.reference-home .infra-copy>p{max-width:620px;margin:14px 0 30px;font-size:16px;line-height:1.7;color:#4e5153;text-align:left}
+.reference-home .infra-points{border-top:1px solid #cbd3da}
+.reference-home .infra-points>div{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid #cbd3da}
+.reference-home .infra-points>div>b{font-size:11px;color:#f47721;min-width:24px}
+.reference-home .infra-points span{display:grid;gap:4px}
+.reference-home .infra-points strong{font-size:13px;color:#002041;text-transform:uppercase;letter-spacing:.04em}
+.reference-home .infra-points small{font-size:12px;color:#65727a;line-height:1.5}
+.reference-home .infra-strip{gap:18px}
+.reference-home .infra-strip img{border-radius:14px;filter:saturate(.78);box-shadow:0 12px 28px #00204112}
+.reference-home .infra-strip img:first-child{border-radius:18px}
+@media(max-width:850px){.reference-home .infra-heading{display:block}.reference-home .infra-copy{margin-top:30px}.reference-home .infra-heading h2{font-size:38px}}
+@media(min-width:851px){
+  .reference-home .infra{padding-top:70px;padding-bottom:28px}
+  .reference-home .contact{padding-top:36px}
+  .reference-home .infra-heading{display:block;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;margin-bottom:34px}
+  .reference-home .infra-heading>div:first-child{display:block}
+  .reference-home .infra-heading h2{margin:12px 0 34px;font-size:clamp(30px,3.6vw,50px);text-align:left}
+  .reference-home .infra-copy{display:grid;grid-template-columns:320px 1fr;gap:42px;align-items:start;margin-top:30px;padding-top:24px;border-top:1px solid #d8dfe3}
+  .reference-home .infra-copy>p{margin:0;font-size:14px}
+  .reference-home .infra-points{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border:0}
+  .reference-home .infra-points>div{display:block;padding:0 18px;border:0;border-left:1px solid #d8dfe3}
+  .reference-home .infra-points>div>b{display:block;margin-bottom:12px}
+  .reference-home .infra-points span{gap:7px}
+  .reference-home .infra-points strong{font-size:11px}
+  .reference-home .infra-points small{font-size:11px}
+  .reference-home .infra-strip{grid-template-columns:repeat(3,1fr)}
+  .reference-home .infra-strip img,.reference-home .infra-strip img:first-child{height:320px}
+}
 @media(min-width:851px){
   .reference-home .statement-inner{max-width:1500px}
   .reference-home .industries .section-heading,.reference-home .industries .industry-grid{max-width:1500px;margin-left:auto;margin-right:auto}
