@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronDown, Facebook, Instagram, Linkedin, Menu, MoveUpRight, Twitter, X } from "lucide-react";
 import { useState } from "react";
-import logoImage from "../assets/brand/logo-flat.jpg";
-import logoWhiteImage from "../assets/brand/logo-white.jpg";
+import logoImage from "../assets/logo.png";
+const logoWhiteImage = logoImage;
 
 export const products = [
   ["Mild Steel", "Reliable general-purpose electrodes for structural and fabrication work.", "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=85"],

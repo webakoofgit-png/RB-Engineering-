@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowDownRight, ArrowRight, BadgeCheck, Check, ChevronDown, Factory, Menu, MoveUpRight, Shield, Sparkles, X } from "lucide-react";
 import { SiteFooter, WhatsAppButton } from "../lib/site";
-import logoImage from "../assets/brand/logo-flat.jpg";
-import logoWhiteImage from "../assets/brand/logo-white.jpg";
+import logoImage from "../assets/logo.png";
+const logoWhiteImage = logoImage;
 import bannerImage from "../assets/banner.png";
 import mobileBannerImage from "../assets/mobile banner.png";
 
@@ -11,6 +11,8 @@ export const Route = createFileRoute("/")({
   component: Home,
   head: () => ({ meta: [
     { title: "RB Engineering | Engineered for Strength" },
+    { property: "og:image", content: logoImage },
+    { name: "twitter:image", content: logoImage },
     { name: "description", content: "Reliable welding electrode solutions designed for precision, durability and performance across industrial applications." },
     { property: "og:title", content: "RB Engineering — Engineered for Strength" },
   ] }),
