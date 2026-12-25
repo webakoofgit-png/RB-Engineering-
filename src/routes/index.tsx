@@ -4,8 +4,8 @@ import { ArrowDownRight, ArrowRight, BadgeCheck, Check, ChevronDown, Factory, Me
 import { SiteFooter, WhatsAppButton } from "../lib/site";
 import logoImage from "../assets/logo.png";
 const logoWhiteImage = logoImage;
-import bannerImage from "../assets/banner.png";
-import mobileBannerImage from "../assets/mobile banner.png";
+import bannerImage from "../assets/desktop banner.png";
+import mobileBannerImage from "../assets/mob banner.png";
 
 export const Route = createFileRoute("/")({
   component: Home,

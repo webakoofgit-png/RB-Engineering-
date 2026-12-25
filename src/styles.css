@@ -408,20 +408,20 @@ h1 em,h2 em,h3 em{color:#FFB400}
 .detail-grid p{max-width:760px;width:100%}
 .about-pillars{display:block!important;padding:72px 8vw;background:#002041;overflow:hidden}
 .about-pillars>.section-kicker{display:none}
-.about-pillars .pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;width:100%;max-width:1100px;margin:0 auto}
-.about-pillars .flip-card{height:285px;perspective:none}
+.about-pillars .pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;width:100%;max-width:1400px;margin:0 auto}
+.about-pillars .flip-card{height:235px;perspective:none}
 .about-pillars .flip-card:first-child{order:2}
 .about-pillars .flip-card:nth-child(2){order:1}
 .about-pillars .flip-card-inner{transform:none!important}
-.about-pillars .flip-card-front{position:absolute;inset:0;background:#002041;border-color:#405a73;border-radius:7px;padding:48px;justify-content:flex-start}
+.about-pillars .flip-card-front{position:absolute;inset:0;background:#002041;border-color:#405a73;border-radius:7px;padding:32px;justify-content:flex-start}
 .about-pillars .flip-card-back{display:none}
 .about-pillars .pillar-icon,.about-pillars .flip-card-front>span{display:none}
 .about-pillars .flip-card-front h3{margin:0 0 20px;font-size:clamp(30px,3vw,42px);text-transform:none;letter-spacing:-.04em}
 .about-pillars .flip-card-front small{display:none}
-.about-pillars .flip-card-front::after{display:block;color:#d6dde3;font-size:16px;line-height:1.6;max-width:680px;text-align:left}
+.about-pillars .flip-card-front::after{display:block;color:#d6dde3;font-size:16px;line-height:1.6;max-width:680px;text-align:justify}
 .about-pillars .flip-card:first-child .flip-card-front::after{content:"Deliver safe and reliable engineering solutions. Apply sound judgement and specialist expertise. Keep customers informed and take responsibility. Improve our work at every stage."}
 .about-pillars .flip-card:nth-child(2) .flip-card-front::after{content:"Be a trusted partner in energy and infrastructure. Set a high standard for quality and safety. Use innovation to solve practical challenges. Earn confidence through dependable delivery."}
-@media(max-width:850px){.about-pillars{padding:55px 6vw}.about-pillars .pillar-grid{grid-template-columns:1fr;gap:18px}.about-pillars .flip-card:first-child,.about-pillars .flip-card:nth-child(2){order:initial}.about-pillars .flip-card{height:260px}.about-pillars .flip-card-front{padding:30px}.about-pillars .flip-card-front::after{font-size:14px}}
+@media(max-width:850px){.about-pillars{padding:55px 6vw}.about-pillars .pillar-grid{grid-template-columns:1fr;gap:18px}.about-pillars .flip-card:first-child,.about-pillars .flip-card:nth-child(2){order:initial}.about-pillars .flip-card{height:220px}.about-pillars .flip-card-front{padding:26px}.about-pillars .flip-card-front::after{font-size:14px}}
 .about-pillars>.section-kicker{display:none}
 .pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(280px,390px));gap:72px;max-width:100%;justify-content:center;margin:0 auto}
 .flip-card{height:260px;perspective:1100px}
@@ -534,3 +534,26 @@ h1 em,h2 em,h3 em{color:#FFB400}
 }
 @media(max-width:850px){.reference-home .quality-copy h2{font-size:30px;line-height:1.05;letter-spacing:-.045em}}
 @media(max-width:850px){.page-cta{display:block;padding:52px 6vw}.page-cta h2{max-width:100%;font-size:clamp(32px,9vw,48px)}.page-cta .button{margin-top:24px}}
+.products-page .page-hero{background:#fff;color:var(--navy);padding-bottom:30px}
+.products-page .catalog-grid{padding-top:30px}
+.industries-page,.industries-page .inner-page,.industries-page .page-hero,.industries-page .page-industries,.industries-page .page-cta{background:#fff}
+.industries-page .page-hero{padding-bottom:30px}
+.industries-page .page-industries{padding-top:30px}
+.industries-page .page-cta{background:#f4f7fa}
+.quality-page .page-hero{padding-bottom:30px}
+.quality-page .detail-quality{padding-top:30px}
+.infrastructure-page .page-hero{padding-bottom:30px}
+.infrastructure-page .equal-infra-gallery{padding-top:30px}
+.career-route .page-hero{padding-bottom:30px}
+.career-route .career-page{padding-top:30px}
+.career-route .career-copy h2{text-align:left}
+.career-route .career-page{background:#f1f3f5}
+.career-route .career-page{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6vw}
+.career-route .career-page form{background:#fff;border:1px solid #d9ded9;border-radius:18px;padding:38px 36px 34px;box-shadow:0 12px 35px #0020410b}
+.career-route .career-page form:before{content:"CONTACT ENQUIRY";display:block;color:#002041;font-size:16px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
+.career-route .career-page label{gap:9px;color:#4e5153;font-size:14px;letter-spacing:0;text-transform:none}
+.career-route .career-page input,.career-route .career-page textarea{background:#fbfcf9;border:1px solid #b8c4cf;border-radius:9px;padding:16px;color:#191c20;font-size:15px}
+.career-route .career-page textarea{min-height:120px}
+.career-route .career-page .button{width:100%;justify-content:space-between;border-radius:999px;background:#ffb400;color:#002041;padding:18px 26px}
+.career-route .career-points span{font-size:14px}
+@media(max-width:850px){.career-route .career-page{grid-template-columns:1fr;gap:40px}}
