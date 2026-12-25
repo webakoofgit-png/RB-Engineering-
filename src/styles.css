@@ -282,6 +282,7 @@ h1 em,h2 em,.intro-copy h2 span,.section-heading h2 span,.infra h2 span{color:va
 }
 .rb-footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.45fr;gap:44px;padding-bottom:58px}
 .rb-footer-brand .brand-logo-inverse{display:block;width:220px;height:76px;object-fit:contain;object-position:left center}
+.rb-footer-brand .logo{width:max-content;background:#fff;padding:7px 12px;border-radius:4px}
 .rb-footer-brand>p{color:#b9c2ca;font-size:14px;line-height:1.7;margin:20px 0 36px}
 .rb-footer-column{display:grid;align-content:start;gap:17px}
 .rb-footer-column h3{font-size:16px;color:#fff;margin:0 0 16px;text-transform:uppercase;letter-spacing:.02em}
@@ -397,6 +398,7 @@ footer .brand-logo-inverse{display:block}
 .reference-home .contact .button{background:#002041;color:#fff}
 h1,h2,h3{color:#002041}
 h1 em,h2 em,h3 em{color:#FFB400}
+.industry-overlay h3{color:#fff}
 .hero h1{color:#fff}
 .page-hero h1{color:#002041}
 .page-cta{padding:62px 8vw;background:#eef1f3;gap:50px}
