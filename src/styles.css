@@ -130,6 +130,32 @@ body,button,input,select,textarea,h1,h2,h3,.logo-mark,.logo-type,.feature p,.pro
 .feedback-nav{position:relative;display:flex;align-items:center}.feedback-nav>span{display:flex;align-items:center;gap:4px;cursor:pointer}.feedback-menu{position:absolute;top:calc(100% + 14px);left:-14px;display:grid;min-width:0;padding:0;background:transparent;border:0;box-shadow:none;border-radius:0;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}.feedback-nav:hover .feedback-menu,.feedback-nav:focus-within .feedback-menu{opacity:1;visibility:visible;transform:none}.feedback-menu a{padding:8px 0!important;white-space:nowrap!important;color:var(--navy)!important;font-size:14px!important;font-weight:700!important;letter-spacing:0!important}.feedback-menu a:hover{background:transparent;color:var(--orange)!important}.feedback-menu a+a{margin-top:2px;background:transparent}.mobile-feedback-label{margin-top:8px;color:var(--orange);font-weight:700}
 .feedback-page{padding:70px 8vw;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.feedback-note h2{font-size:clamp(36px,4vw,60px);line-height:1;text-transform:uppercase;margin:14px 0 24px}.feedback-note p{max-width:420px;color:#65727a;line-height:1.7;font-size:14px}.feedback-page form{display:grid;gap:18px}.feedback-page label{display:grid;gap:7px;color:#78858b;font-size:10px;letter-spacing:1px;text-transform:uppercase}.feedback-page input,.feedback-page select,.feedback-page textarea{border:0;border-bottom:1px solid var(--line);padding:11px 0;outline:0;color:var(--ink);resize:vertical;background:transparent}.feedback-page input:focus,.feedback-page select:focus,.feedback-page textarea:focus{border-color:var(--orange)}
 @media(max-width:850px){.feedback-page{padding:55px 6vw;grid-template-columns:1fr;gap:40px}.feedback-menu{display:none}}
+.reference-header .feedback-menu{min-width:260px;padding:12px 16px;background:#fff;border:1px solid #d9e1ea;box-shadow:0 12px 28px #0929571c;border-radius:6px}
+.reference-header .feedback-menu a{color:var(--navy)!important}
+.feedback-general-page .page-hero{padding:70px 8vw 45px}
+.feedback-general-page .page-hero h1{font-size:clamp(42px,5vw,70px);margin:0 0 16px;text-align:left}
+.feedback-general-page .page-hero>p{max-width:620px;font-size:16px}
+.feedback-general-page .feedback-page{padding:55px 8vw;gap:7vw}
+.feedback-general-page .feedback-page{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6vw}
+.feedback-general-page .feedback-note h2{text-align:left;font-size:clamp(34px,4vw,54px);line-height:1.05}
+.feedback-general-page .feedback-page{background:#f1f3f5}
+.feedback-general-page .feedback-page form{background:#fff;border:1px solid #d9ded9;border-radius:18px;padding:38px 36px 34px;box-shadow:0 12px 35px #0020410b}
+.feedback-general-page .feedback-page form:before{content:"GENERAL FEEDBACK";display:block;color:#002041;font-size:16px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
+.feedback-general-page .feedback-page label{gap:9px;color:#4e5153;font-size:14px;letter-spacing:0;text-transform:none}
+.feedback-general-page .feedback-page input,.feedback-general-page .feedback-page textarea{background:#fbfcf9;border:1px solid #b8c4cf;border-radius:9px;padding:16px;color:#191c20;font-size:15px}
+.feedback-general-page .feedback-page textarea{min-height:120px}
+.feedback-general-page .feedback-page .button{width:100%;justify-content:space-between;border-radius:999px;background:#ffb400;color:#002041;padding:18px 26px}
+@media(max-width:850px){.feedback-general-page .feedback-page{grid-template-columns:1fr;gap:40px}}
+.complaint-page-route .feedback-page{background:#f1f3f5}
+.complaint-page-route .feedback-page{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6vw}
+.complaint-page-route .feedback-note h2{text-align:left}
+.complaint-page-route .feedback-page form{background:#fff;border:1px solid #d9ded9;border-radius:18px;padding:38px 36px 34px;box-shadow:0 12px 35px #0020410b}
+.complaint-page-route .feedback-page form:before{content:"PRODUCT COMPLAINT";display:block;color:#002041;font-size:16px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
+.complaint-page-route .feedback-page label{gap:9px;color:#4e5153;font-size:14px;letter-spacing:0;text-transform:none}
+.complaint-page-route .feedback-page input,.complaint-page-route .feedback-page select,.complaint-page-route .feedback-page textarea{background:#fbfcf9;border:1px solid #b8c4cf;border-radius:9px;padding:16px;color:#191c20;font-size:15px}
+.complaint-page-route .feedback-page textarea{min-height:120px}
+.complaint-page-route .feedback-page .button{width:100%;justify-content:space-between;border-radius:999px;background:#ffb400;color:#002041;padding:18px 26px}
+@media(max-width:850px){.complaint-page-route .feedback-page{grid-template-columns:1fr;gap:40px}}
 .brand-logo-image{display:block;width:150px;height:58px;object-fit:contain;object-position:left center}.career-page{padding:70px 8vw;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.career-copy h2{font-size:clamp(38px,4vw,62px);line-height:1;text-transform:uppercase;margin:14px 0 24px}.career-copy>p{max-width:430px;color:#65727a;line-height:1.7;font-size:14px}.career-points{display:grid;gap:12px;margin-top:34px;border-top:1px solid var(--line);padding-top:18px}.career-points span{font:600 12px Inter;text-transform:uppercase;color:var(--navy)}.career-page form{display:grid;gap:18px}.career-page label{display:grid;gap:7px;color:#78858b;font-size:10px;letter-spacing:1px;text-transform:uppercase}.career-page input,.career-page textarea{border:0;border-bottom:1px solid var(--line);padding:11px 0;outline:0;color:var(--ink);resize:vertical;background:transparent}.career-page input:focus,.career-page textarea:focus{border-color:var(--orange)}
 @media(max-width:850px){.brand-logo-image{width:132px;height:54px}.career-page{padding:55px 6vw;grid-template-columns:1fr;gap:40px}}
 .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;display:grid;place-items:center;width:58px;height:58px;padding:0;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 10px 28px #07152045;transition:transform .3s var(--ease-industrial),box-shadow .3s,background .3s}.whatsapp-float svg{width:30px;height:30px;fill:currentColor}.whatsapp-float span{position:absolute;right:70px;white-space:nowrap;padding:8px 11px;border-radius:5px;background:var(--navy);color:#fff;font:700 10px Manrope;letter-spacing:.7px;text-transform:uppercase;opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .25s,transform .25s}.whatsapp-float:hover{background:#1ebe5d;transform:translateY(-5px);box-shadow:0 16px 34px #07152055}.whatsapp-float:hover span,.whatsapp-float:focus-visible span{opacity:1;transform:none}.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(max-width:520px){.whatsapp-float{right:16px;bottom:16px;width:52px;height:52px}.whatsapp-float svg{width:27px;height:27px}}
@@ -547,7 +573,7 @@ h1 em,h2 em,h3 em{color:#FFB400}
 .career-route .page-hero{padding-bottom:30px}
 .career-route .career-page{padding-top:30px}
 .career-route .career-copy h2{text-align:left}
-.career-route .career-page{background:#f1f3f5}
+.career-route .career-page{background:#fff}
 .career-route .career-page{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6vw}
 .career-route .career-page form{background:#fff;border:1px solid #d9ded9;border-radius:18px;padding:38px 36px 34px;box-shadow:0 12px 35px #0020410b}
 .career-route .career-page form:before{content:"CONTACT ENQUIRY";display:block;color:#002041;font-size:16px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
